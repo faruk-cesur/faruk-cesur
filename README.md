@@ -46,5 +46,5 @@ A comment analysis tool for YouTube channels. It collects the comments of a vide
 
 <picture>
   <source media="(max-width: 600px)" srcset="gorsel/yetenek-tel.png">
-  <img src="gorsel/yetenek.png" alt="Process: Process automation, Marketplace reconciliation, Data analysis; Development: AI-assisted development, Google Apps Script, Unity, C#; Spreadsheets: Microsoft Excel, Google Sheets; Accounting software: Netsim Ofisnet, Netsim T4, ETA:V.8-SQL; Education: Atatürk University, Associate Degree in Computer Programming, 2024–2026; Language: English, B1 (intermediate)" width="100%">
+  <img src="gorsel/yetenek.png" alt="Process: Process automation, Marketplace reconciliation, Data analysis; Development: AI-assisted development, Google Apps Script, Unity, C#; Spreadsheets: Microsoft Excel, Google Sheets; Accounting software: Netsim Ofisnet, Netsim T4, ETA:V.8-SQL; Education: Atatürk University, Associate Degree in Computer Programming, 2024–2026, GPA 3.70/4.00, certificate of high achievement in four semesters; Language: English, B1 (intermediate)" width="100%">
 </picture>
