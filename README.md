@@ -1,4 +1,4 @@
-<a href="https://farukcesur.appcore.com.tr/?dil=en"><img src="gorsel/site.png" alt="Faruk Cesur, process and automation specialist: I automate repetitive work." width="100%"></a>
+<a href="https://farukcesur.appcore.com.tr/?dil=en"><img src="gorsel/site.png" alt="Faruk Cesur, process and automation specialist: I analyse business processes and turn them into systems that run themselves. The AI-assisted apps I build cut days of work down to hours." width="100%"></a>
 
 <p align="center">
   <a href="https://farukcesur.appcore.com.tr/?dil=en"><img src="gorsel/d-site.png" alt="Visit my website" height="44"></a>
